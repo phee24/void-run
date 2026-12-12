@@ -12,9 +12,12 @@ Open `index.html` in any modern browser, or use the live link above. No install,
 
 ## Controls
 
-- Move: arrow keys or A/D
-- Jump: W, up arrow, or space
-- Shoot: J or X
+- Move: arrow keys or WASD
+- Jump: space
+- Shoot: Z
+- Shoot up: up arrow + Z
+
+Catch golden stars to level up your laser. Beat the Void Octopus.
 
 ## License
 
